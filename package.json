@@ -1,6 +1,6 @@
 {
   "name": "present-md-export",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Export present-md markdown presentations to PDF",
   "type": "module",
   "bin": {
